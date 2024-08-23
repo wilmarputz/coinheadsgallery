@@ -51,7 +51,7 @@ function App() {
     <div className={`flex justify-center items-center min-h-screen p-2 ${isBugged ? 'bugged' : ''}`}>
       {showPrankMessage && (
         <div className="prank-message">
-          Pegadinha! 😂
+          GOTCHA!!! 😂
         </div>
       )}
       <div className={`window w-full lg:w-3/4 xl:w-2/3 ${gravityActive ? 'gravity' : ''}`}>
